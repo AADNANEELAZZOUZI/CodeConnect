@@ -1,0 +1,151 @@
+{
+  "freelances":[
+  {
+    "id": 1,
+    "nom": "Sofia Benali",
+    "photo": "https://randomuser.me/api/portraits/women/45.jpg",
+    "specialisation": "Développeuse web (React, Node.js)",
+    "bio": "Développeuse full-stack avec 5 ans d’expérience dans la création d’applications modernes et performantes. Passionnée par les technologies JavaScript et le design fonctionnel.",
+    "competences": ["React", "Node.js", "MongoDB", "Express", "Next.js", "API REST"],
+    "projets": [
+      { "nom": "WebApp E-commerce ModeShop", "description": "Site complet avec gestion admin et intégration Stripe.", "annee": 2024 },
+      { "nom": "Plateforme Learnify", "description": "Application d’apprentissage en ligne avec comptes étudiants et professeurs.", "annee": 2023 }
+    ],
+    "tarif_horaire": 40,
+    "note_moyenne": 4.8,
+    "avis": [
+      { "client": "Amine R.", "commentaire": "Travail soigné et rapide, excellente communication.", "note": 5 },
+      { "client": "Laila M.", "commentaire": "Bon sens de l’organisation et code propre.", "note": 4.6 }
+    ]
+  },
+  {
+    "id": 2,
+    "nom": "Youssef Amrani",
+    "photo": "https://randomuser.me/api/portraits/men/33.jpg",
+    "specialisation": "Designer UI/UX",
+    "bio": "Designer passionné par l’expérience utilisateur. J’aide les entreprises à concevoir des interfaces claires et modernes.",
+    "competences": ["Figma", "Adobe XD", "Illustrator", "Wireframing", "Prototypage", "Branding"],
+    "projets": [
+      { "nom": "Refonte UX d’une app bancaire", "description": "Optimisation du parcours utilisateur pour une application mobile.", "annee": 2024 },
+      { "nom": "Design system pour startup", "description": "Création d’un design system cohérent et modulaire.", "annee": 2023 }
+    ],
+    "tarif_horaire": 35,
+    "note_moyenne": 4.6,
+    "avis": [
+      { "client": "Salma T.", "commentaire": "Très créatif et professionnel.", "note": 4.8 },
+      { "client": "Hamza E.", "commentaire": "Design réussi mais petit retard sur la livraison.", "note": 4.4 }
+    ]
+  },
+  {
+    "id": 3,
+    "nom": "Lina Haddad",
+    "photo": "https://randomuser.me/api/portraits/women/67.jpg",
+    "specialisation": "Rédactrice web SEO",
+    "bio": "Rédactrice web avec 6 ans d’expérience en SEO et storytelling. J’écris des contenus optimisés pour améliorer la visibilité en ligne.",
+    "competences": ["SEO", "Rédaction web", "Copywriting", "WordPress", "Analyse sémantique"],
+    "projets": [
+      { "nom": "Blog santé OptiLife", "description": "Rédaction de 50 articles SEO et gestion éditoriale.", "annee": 2024 },
+      { "nom": "Contenus marketing pour agence", "description": "Création de fiches produits et textes publicitaires.", "annee": 2023 }
+    ],
+    "tarif_horaire": 30,
+    "note_moyenne": 4.7,
+    "avis": [
+      { "client": "Reda B.", "commentaire": "Textes bien structurés et optimisés SEO.", "note": 4.8 },
+      { "client": "Meryem S.", "commentaire": "Très bon niveau de français et d’analyse.", "note": 4.6 }
+    ]
+  },
+  {
+    "id": 4,
+    "nom": "Omar El Idrissi",
+    "photo": "https://randomuser.me/api/portraits/men/29.jpg",
+    "specialisation": "Développeur mobile (Flutter, Kotlin)",
+    "bio": "Développeur mobile passionné par la performance et l’expérience utilisateur. Je conçois des applications fluides et fiables.",
+    "competences": ["Flutter", "Kotlin", "Firebase", "REST API", "Android Studio", "UI Responsive"],
+    "projets": [
+      { "nom": "App de livraison GoFood", "description": "Développement complet avec suivi en temps réel.", "annee": 2024 },
+      { "nom": "Application fitness FitMe", "description": "App de coaching sportif avec authentification Firebase.", "annee": 2023 }
+    ],
+    "tarif_horaire": 45,
+    "note_moyenne": 4.9,
+    "avis": [
+      { "client": "Nabil K.", "commentaire": "Application fluide et sans bug, excellent développeur.", "note": 5 },
+      { "client": "Hajar L.", "commentaire": "Très à l’écoute et professionnel.", "note": 4.8 }
+    ]
+  },
+  {
+    "id": 5,
+    "nom": "Nadia Kabbaj",
+    "photo": "https://randomuser.me/api/portraits/women/22.jpg",
+    "specialisation": "Traductrice (Français - Anglais - Arabe)",
+    "bio": "Traductrice trilingue diplômée, spécialisée dans les textes techniques, marketing et administratifs.",
+    "competences": ["Traduction", "Relecture", "Adaptation culturelle", "CAT Tools"],
+    "projets": [
+      { "nom": "Traduction site corporate", "description": "Traduction intégrale du site en trois langues.", "annee": 2024 },
+      { "nom": "Documents juridiques", "description": "Traduction certifiée de contrats et rapports.", "annee": 2023 }
+    ],
+    "tarif_horaire": 28,
+    "note_moyenne": 4.5,
+    "avis": [
+      { "client": "Karim A.", "commentaire": "Excellente maîtrise linguistique.", "note": 4.7 },
+      { "client": "Zineb H.", "commentaire": "Très fiable et respectueuse des délais.", "note": 4.4 }
+    ]
+  },
+  {
+    "id": 6,
+    "nom": "Rachid El Fassi",
+    "photo": "https://randomuser.me/api/portraits/men/50.jpg",
+    "specialisation": "Expert marketing digital",
+    "bio": "Spécialiste du marketing digital et de la publicité en ligne. J’aide les marques à augmenter leur visibilité et leurs ventes.",
+    "competences": ["Google Ads", "Meta Ads", "SEO", "Stratégie marketing", "Analytics"],
+    "projets": [
+      { "nom": "Campagne Ads pour boutique en ligne", "description": "Hausse du trafic de +80% en 3 mois.", "annee": 2024 },
+      { "nom": "Audit SEO complet", "description": "Optimisation technique et sémantique pour PME.", "annee": 2023 }
+    ],
+    "tarif_horaire": 38,
+    "note_moyenne": 4.4,
+    "avis": [
+      { "client": "Imane T.", "commentaire": "Très bon suivi et résultats concrets.", "note": 4.5 },
+      { "client": "Sami D.", "commentaire": "Quelques retards mais travail de qualité.", "note": 4.3 }
+    ]
+  },
+  {
+    "id": 7,
+    "nom": "Mouna Essafi",
+    "photo": "https://randomuser.me/api/portraits/women/35.jpg",
+    "specialisation": "Community manager",
+    "bio": "Community manager avec 4 ans d’expérience. Je gère des communautés actives et des campagnes engageantes sur les réseaux sociaux.",
+    "competences": ["Social Media", "Canva", "Copywriting", "Planification", "Analytics", "Publicité Meta"],
+    "projets": [
+      { "nom": "Gestion d’un compte Instagram mode", "description": "Croissance organique de 0 à 15k abonnés en 6 mois.", "annee": 2024 },
+      { "nom": "Campagne TikTok", "description": "Création de contenu viral pour une marque locale.", "annee": 2023 }
+    ],
+    "tarif_horaire": 25,
+    "note_moyenne": 4.3,
+    "avis": [
+      { "client": "Nadia F.", "commentaire": "Très bonne créativité et régularité.", "note": 4.4 },
+      { "client": "Yassine H.", "commentaire": "Bonne communication, quelques retards mineurs.", "note": 4.2 }
+    ]
+  },
+  {
+    "id": 8,
+    "nom": "Hassan Oulkadi",
+    "photo": "https://randomuser.me/api/portraits/men/60.jpg",
+    "specialisation": "Développeur backend (Laravel, Python)",
+    "bio": "Développeur backend avec 7 ans d’expérience. Spécialisé dans les API, la sécurité et la performance des serveurs.",
+    "competences": ["Laravel", "Python", "MySQL", "Docker", "API REST", "Tests unitaires"],
+    "projets": [
+      { "nom": "API SaaS TaskFlow", "description": "Backend complet avec authentification JWT et rôles utilisateurs.", "annee": 2024 },
+      { "nom": "Plateforme de gestion RH", "description": "Développement d’un système RH interne pour PME.", "annee": 2023 }
+    ],
+    "tarif_horaire": 42,
+    "note_moyenne": 4.8,
+    "avis": [
+      { "client": "Fatima Z.", "commentaire": "Très compétent et organisé.", "note": 4.9 },
+      { "client": "Oussama L.", "commentaire": "Excellente compréhension du besoin technique.", "note": 4.7 }
+    ]
+  }
+],
+  "cl":[
+
+  ]
+}
